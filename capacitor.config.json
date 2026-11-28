@@ -1,0 +1,12 @@
+{
+  "appId": "com.example.employeedirectory",
+  "appName": "Khulna Officer Directory",
+  "webDir": "www",
+  "server": {
+    "url": "https://hmahmud210-del.github.io/khulna-part-employee-directory/",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
